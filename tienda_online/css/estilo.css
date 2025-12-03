@@ -1,0 +1,71 @@
+/* Reset básico */
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, sans-serif; }
+body { background-color: #f9f9f9; color: #333; padding-bottom: 50px; }
+a { text-decoration: none; color: #007bff; }
+a:hover { text-decoration: underline; }
+
+/* Contenedor principal centrado */
+.container { max-width: 1000px; margin: 0 auto; padding: 20px; }
+
+/* --- HEADER / NAV (Como en la página 5 del PDF) --- */
+nav {
+    display: flex;
+    justify-content: space-between; /* Separa menú izquierda y carrito derecha */
+    align-items: center;
+    background-color: #fff;
+    padding: 15px 10%;
+    border-bottom: 2px solid #ddd;
+    margin-bottom: 20px;
+}
+.nav-links a { margin-right: 15px; font-weight: bold; color: #333; text-transform: uppercase; font-size: 14px; }
+.nav-cart { font-weight: bold; font-size: 16px; }
+
+/* --- GRIDS (Categorías y Productos) --- */
+.grid-box {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+.card {
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 15px;
+    text-align: center;
+    border-radius: 5px;
+    transition: transform 0.2s;
+}
+.card:hover { transform: translateY(-5px); box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+.card img { max-width: 100%; height: auto; margin-bottom: 10px; }
+.card h3 { font-size: 16px; margin: 10px 0; }
+.price { color: #28a745; font-weight: bold; font-size: 18px; }
+
+/* --- PÁGINA DE PRODUCTO (Detalle) --- */
+.producto-detalle {
+    display: flex;
+    background: #fff;
+    padding: 30px;
+    border: 1px solid #ddd;
+    gap: 30px;
+}
+.producto-img { flex: 1; }
+.producto-img img { width: 100%; border: 1px solid #eee; }
+.producto-info { flex: 1; display: flex; flex-direction: column; justify-content: center; }
+.producto-info h1 { margin-bottom: 15px; }
+.producto-info .desc { color: #666; line-height: 1.6; margin-bottom: 20px; }
+.btn-add {
+    background-color: #333; color: #fff; padding: 10px 20px; border: none; cursor: pointer; font-size: 16px; width: fit-content;
+}
+.btn-add:hover { background-color: #000; text-decoration: none; }
+
+/* --- TABLAS (Carrito y Admin) --- */
+table { width: 100%; border-collapse: collapse; background: #fff; margin-bottom: 20px; }
+th, td { padding: 12px; border: 1px solid #ddd; text-align: left; }
+th { background-color: #f4f4f4; }
+.actions a { color: #dc3545; font-size: 12px; }
+
+/* --- FORMULARIOS (Checkout y Login) --- */
+.form-box { background: #fff; padding: 20px; border: 1px solid #ddd; max-width: 500px; margin: 0 auto; }
+input, textarea { width: 100%; padding: 10px; margin: 5px 0 15px; border: 1px solid #ccc; border-radius: 4px; }
+button { padding: 10px 20px; cursor: pointer; background: #007bff; color: white; border: none; }
+button:hover { background: #0056b3; }
